@@ -1,0 +1,120 @@
+========================================================================
+COMPUTATIONAL THINKING & PROGRAMMING ASSIGNMENTS
+========================================================================
+
+------------------------------------------------------------------------
+ASSIGNMENT 1: PSEUDOCODE DEVELOPMENT
+------------------------------------------------------------------------
+Task: Write detailed pseudocode for a program that takes a number as input,
+calculates the square if even or cube if odd, and outputs the result.
+Includes conditional (IF/ELSE) and looping (WHILE) constructs.
+
+PSEUDOCODE:
+
+START PROGRAM
+
+    DECLARE integer number
+    DECLARE integer result
+    DECLARE string userChoice
+    SET userChoice = "yes"
+
+    // Loop allows the user to perform the calculation multiple times
+    WHILE userChoice is equal to "yes" DO
+
+        PRINT "Please enter a number: "
+        INPUT number
+
+        // Conditional logic to check for Even or Odd
+        // (Modulus operator '%' checks the remainder)
+        IF (number % 2) equals 0 THEN
+            // Number is Even
+            SET result = number * number
+            PRINT "Number is Even. The Square is: " + result
+        ELSE
+            // Number is Odd
+            SET result = number * number * number
+            PRINT "Number is Odd. The Cube is: " + result
+        END IF
+
+        PRINT "Do you want to calculate another number? (yes/no): "
+        INPUT userChoice
+
+    END WHILE
+
+    PRINT "Program finished. Goodbye."
+
+END PROGRAM
+
+
+------------------------------------------------------------------------
+ASSIGNMENT 2: FLOWCHART CREATION (TEXT REPRESENTATION)
+------------------------------------------------------------------------
+Task: Logic for a user login process with 3 attempts.
+
+FLOWCHART LOGIC DESCRIPTION:
+
+1. [START]
+2. INITIALIZE attempts = 0
+3. INITIALIZE max_attempts = 3
+4. [DECISION LOOP] -> Is attempts < max_attempts?
+    |   NO: Go to Step 9 (Lock Account)
+    |   YES: Continue to Step 5
+5. [INPUT] Enter Username and Password
+6. [DECISION] Is Credential Valid?
+    |   YES: Go to Step 8 (Success)
+    |   NO: INCREMENT attempts by 1
+            PRINT "Invalid credentials"
+            Go back to Step 4 (Loop)
+7. [PROCESS] (Loop continues until max attempts reached)
+8. [OUTPUT] "Login Successful! Welcome." -> [END]
+9. [OUTPUT] "Account Locked due to too many failed attempts." -> [END]
+
+
+------------------------------------------------------------------------
+ASSIGNMENT 3: FUNCTION DESIGN AND MODULARIZATION
+------------------------------------------------------------------------
+Task: Design two modular functions (Factorial and Fibonacci) and explain
+how modularity helps.
+
+1. IMPORTANCE OF MODULARITY
+   Modularity splits a large program into smaller, self-contained
+   functions.
+   - Code Reuse: You write the complex math logic once and reuse it.
+   - Organization: It makes the main code readable (e.g., just seeing
+     "Factorial(5)" is clearer than seeing the raw loop code).
+   - Debugging: If the Fibonacci answer is wrong, you know exactly
+     where to look.
+
+2. FUNCTION 1: FACTORIAL CALCULATOR
+   Input: Integer n
+   Output: Factorial of n (n!)
+
+   PSEUDOCODE:
+   FUNCTION Factorial(n)
+       IF n < 0 THEN RETURN -1 (Error)
+       IF n == 0 THEN RETURN 1
+       
+       SET result = 1
+       FOR i FROM 1 TO n DO
+           SET result = result * i
+       END FOR
+       RETURN result
+   END FUNCTION
+
+3. FUNCTION 2: NTH FIBONACCI NUMBER
+   Input: Integer n
+   Output: The nth number in the Fibonacci sequence
+
+   PSEUDOCODE:
+   FUNCTION Fibonacci(n)
+       IF n < 0 THEN RETURN -1 (Error)
+       IF n == 0 THEN RETURN 0
+       IF n == 1 THEN RETURN 1
+
+       // Recursive call
+       RETURN Fibonacci(n - 1) + Fibonacci(n - 2)
+   END FUNCTION
+
+========================================================================
+END OF DOCUMENT
+========================================================================

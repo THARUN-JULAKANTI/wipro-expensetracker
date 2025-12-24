@@ -1,0 +1,81 @@
+
+ASSIGNMENT 1: PSEUDOCODE AND FLOWCHART FOR BUBBLE SORT ALGORITHM
+
+1. INTRODUCTION
+Bubble Sort is a simple comparison-based sorting algorithm. It works by repeatedly
+comparing adjacent elements and swapping them if they are in the wrong order.
+With each pass, the largest element moves to its correct position at the end of the array.
+This process continues until the entire array is sorted.
+
+2. PSEUDOCODE FOR BUBBLE SORT
+
+BEGIN
+    READ array A of size n
+
+    FOR i ← 0 TO n - 2
+        FOR j ← 0 TO n - 2 - i
+            IF A[j] > A[j + 1] THEN
+                SWAP A[j] and A[j + 1]
+            END IF
+        END FOR
+    END FOR
+
+    DISPLAY sorted array A
+END
+
+3. FLOWCHART (TEXT REPRESENTATION)
+
+Start
+  |
+Read array A and size n
+  |
+Set i = 0
+  |
+Set j = 0
+  |
+Compare A[j] and A[j+1]
+  |
+Is A[j] > A[j+1] ?
+  |---- Yes ----> Swap A[j] and A[j+1]
+  |---- No -----> Continue
+  |
+Increment j
+  |
+j < n - 1 - i ?
+  |---- Yes ----> Repeat comparison
+  |---- No -----> Increment i
+  |
+i < n - 1 ?
+  |---- Yes ----> Next pass
+  |---- No -----> Display sorted array
+  |
+End
+
+4. DRY RUN OF BUBBLE SORT
+
+Input Array:
+[5, 1, 4, 2, 8]
+
+Pass 1:
+Compare 5 and 1 → Swap → [1, 5, 4, 2, 8]
+Compare 5 and 4 → Swap → [1, 4, 5, 2, 8]
+Compare 5 and 2 → Swap → [1, 4, 2, 5, 8]
+Compare 5 and 8 → No Swap
+Result after Pass 1: [1, 4, 2, 5, 8]
+
+Pass 2:
+Compare 1 and 4 → No Swap
+Compare 4 and 2 → Swap → [1, 2, 4, 5, 8]
+Compare 4 and 5 → No Swap
+Result after Pass 2: [1, 2, 4, 5, 8]
+
+Pass 3:
+Compare 1 and 2 → No Swap
+Compare 2 and 4 → No Swap
+
+Final Sorted Array:
+[1, 2, 4, 5, 8]
+
+5. CONCLUSION
+Bubble Sort is easy to understand and implement. However, it is inefficient for large
+datasets due to its O(n^2) time complexity. It is mainly used for educational purposes.
