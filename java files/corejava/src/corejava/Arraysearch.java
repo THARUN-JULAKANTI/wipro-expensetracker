@@ -1,5 +1,5 @@
 package corejava;
-import java.util.Scanner;20
+import java.util.Scanner;
 
 public class Arraysearch {
 
