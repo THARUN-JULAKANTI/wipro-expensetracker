@@ -1,0 +1,24 @@
+package com.training;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+import com.training.model.HelloWorld;
+import com.training.model.Shape;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+       ApplicationContext context;
+       context=new ClassPathXmlApplicationContext("beans.xml");
+      Shape shape;
+      shape=(Shape) context.getBean("circleBean");
+      System.out.println(shape.getArea());
+      
+    }
+}

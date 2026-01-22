@@ -1,0 +1,11 @@
+img{
+    width:200px;
+    height:200px;
+    border:solid 3mm yellow;
+    margin:2cm;
+    padding-left: 1cm;
+    padding-right: 1cm;
+    padding-bottom: 1cm;
+    padding-top: 2cm;
+    background-color: grey;
+}

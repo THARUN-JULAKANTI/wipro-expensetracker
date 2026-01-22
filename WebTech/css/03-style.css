@@ -1,0 +1,36 @@
+table{
+    border:solid 2mm black;
+    width:60%;
+    border-collapse: collapse;
+    margin:5cm;
+}
+td{
+    border:solid 1mm black;
+    padding:2cm;
+    background-color: yellow;
+}
+th{
+    background-color:grey;
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+}
+.numeric{
+text-align:right ;
+}
+.blackify{
+    background-color: black;
+    color: white;
+}
+#summary{
+    background-color: lightgreen;
+    color: black;
+    font-size: larger;
+
+}
+
+#summary td{
+    background-color: lightgreen;
+    color: black;
+    font-size: larger;
+}

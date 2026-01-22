@@ -1,0 +1,36 @@
+package com.training.ui;
+
+import java.time.LocalDate;
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+
+import com.training.bean.Employee;
+
+public class Main2 {
+	static void insert() {
+		SessionFactory sessionFactory=new Configuration().configure().buildSessionFactory();
+
+		Session session=sessionFactory.openSession();
+
+		Employee employee=new Employee(103, "Srihasan", "MALE", "HR", LocalDate.now(), 50000.00, true);
+
+		session.getTransaction().begin();
+
+		session.persist(employee);
+
+		session.getTransaction().commit();
+
+		session.close();
+
+		sessionFactory.close();
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		insert();
+
+	}
+
+
+}

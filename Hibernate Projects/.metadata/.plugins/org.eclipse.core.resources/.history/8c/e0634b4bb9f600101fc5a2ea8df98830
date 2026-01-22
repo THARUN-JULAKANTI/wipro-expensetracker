@@ -1,0 +1,82 @@
+package com.training.bean;
+inport java.time.LocalDate;
+public class Employee {
+	private int id;
+	private String name;
+	private String gender;
+	private String department;
+	private LocalDate dataOfjoin;
+	private boolean relocation;
+	public Employee() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	public Employee(int id, String name, String gender, String department, LocalDate dataOfjoin, boolean relocation) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.gender = gender;
+		this.department = department;
+		this.dataOfjoin = dataOfjoin;
+		this.relocation = relocation;
+	}
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getGender() {
+		return gender;
+	}
+	public void setGender(String gender) {
+		this.gender = gender;
+	}
+	public String getDepartment() {
+		return department;
+	}
+	public void setDepartment(String department) {
+		this.department = department;
+	}
+	public LocalDate getDataOfjoin() {
+		return dataOfjoin;
+	}
+	public void setDataOfjoin(LocalDate dataOfjoin) {
+		this.dataOfjoin = dataOfjoin;
+	}
+	public boolean isRelocation() {
+		return relocation;
+	}
+	public void setRelocation(boolean relocation) {
+		this.relocation = relocation;
+	}
+	@Override
+	public String toString() {
+		return "Employee [id=" + id + ", name=" + name + ", gender=" + gender + ", department=" + department
+				+ ", dataOfjoin=" + dataOfjoin + ", relocation=" + relocation + "]";
+	}
+	@Override
+	public int hashCode() {
+		return Objects.hash(id);
+	}
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (obj == null)
+			return false;
+		if (getClass() != obj.getClass())
+			return false;
+		Employee other = (Employee) obj;
+		return id == other.id;
+	}
+
+}
+
+}

@@ -1,0 +1,15 @@
+package com.training.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+
+import com.training.model.HelloWorld;
+
+@Configuration
+public class MyConfiguration1 {
+	@Bean(name="hw")
+public HelloWorld f1() {
+	HelloWorld obj=new HelloWorld();
+	return obj;
+}
+}

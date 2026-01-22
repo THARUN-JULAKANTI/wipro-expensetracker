@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        alert("Welcome to alert")
+       var name= prompt("Enter your name")
+       alert(name)
+       var choice=confirm("are you sure?")
+       alert(choice)
+       var inp1=prompt("enter price ");
+       var price=parseFloat(inp1);
+       var inp2=prompt("enter the discount");
+       var discount=parseFloat(inp2);
+       if(isNaN(price)||isNaN(discount)){
+        alert("invalid input")
+       }
+       else{
+       var net=price-price*discount;
+       alert(net)
+       }
+       function printNum(){
+        console.log(10)
+       }
+      // setTimeout(printNum,3000);
+     // setInterval(printNum,3000);
+    </script>
+</body>
+</html>

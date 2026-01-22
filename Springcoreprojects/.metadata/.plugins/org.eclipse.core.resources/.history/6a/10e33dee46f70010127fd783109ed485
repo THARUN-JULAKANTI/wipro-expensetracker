@@ -1,0 +1,9 @@
+package com.training.model;
+
+public class HelloWorld {
+	private String message;
+	@Override
+	public String toString() {
+		return "HelloWorld [message=" + message + "]";
+	}
+}

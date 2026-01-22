@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\Springcoreprojects\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3260468358.index
+2990747843.index
+2389468331.index

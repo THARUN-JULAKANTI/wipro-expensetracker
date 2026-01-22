@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-mapping>
+<class name="com.training.bean.Person" table="persons">
+<id name="id" column="person_id"></id>
+<property name="firstName" column="first_name"></property>
+<property name="lastName" column="last_name"></property>
+<property name="age" column="age"></property>
+</class>
+</hibernate-mapping>

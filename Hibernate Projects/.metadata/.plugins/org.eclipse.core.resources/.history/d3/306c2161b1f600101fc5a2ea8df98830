@@ -1,0 +1,33 @@
+package com.training.ui;
+
+import org.hibernate.SessionFactory;
+import org.hibernate.cfg.Configuration;
+import org.hibernate.Session;
+
+import com.training.bean.Person;
+
+public class Main1 {
+static void insert() {
+	SessionFactory sessionFactory=new Configuration().configure().buildSessionFactory();
+	Session session=sessionFactory.openSession();
+	Person person=new Person(104,"naresh","reddy",28);
+	
+	
+	session.getTransaction().begin();
+	session.persist(person);
+	session.getTransaction().commit();
+	
+	System.out.println("Person Saved");
+	
+	session.close();
+	sessionFactory.close();
+}
+	
+	
+	
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+insert();
+	}
+
+}
