@@ -1,0 +1,5 @@
+INDEX VERSION 1.134
+C:\Spring MVC Projects\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3672751407.index
+\01-spring-web\src\main\resources
+C:\Spring MVC Projects\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2996539656.index
+\01-spring-web\src\main\java

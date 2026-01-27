@@ -1,0 +1,6 @@
+FROM openjdk:17.0.2-jdk
+
+WORKDIR /app
+COPY src/com ./firstjava
+RUN javac firstjava/cloud/cloud.java
+CMD["java", "firstjava.cloud.cloud"]
