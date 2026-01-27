@@ -1,0 +1,13 @@
+use librarydb;
+
+START TRANSACTION;
+
+SET TRANSACTION ISOLATION LEVEL SERIALIZABLE;
+
+UPDATE Book
+SET title = 'Advanced DBMS'
+WHERE book_id = 1;
+
+COMMIT;
+
+SELECT * FROM Book WHERE book_id = 1 FOR UPDATE;

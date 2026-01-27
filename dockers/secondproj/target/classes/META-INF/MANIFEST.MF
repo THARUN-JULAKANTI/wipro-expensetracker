@@ -1,5 +1,6 @@
 Manifest-Version: 1.0
-Build-Jdk-Spec: 21
-Main-Class: com.wip.MainClass
+Build-Jdk-Spec: 25
+Class-Path: mysql-connector-j-8.3.0.jar protobuf-java-3.25.1.jar
+Main-Class: com.wip.view.MainClass
 Created-By: Maven Integration for Eclipse
 
