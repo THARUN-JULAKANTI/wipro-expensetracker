@@ -41,7 +41,7 @@ pipeline {
                echo "Push Docker Image to DockerHub for mvn project"
                  withCredentials([string(credentialsId: 'julakantitharun', variable: 'DOCKER_PASS')]) {
                          bat '''
-   	        echo %DOCKER_PASS% | docker login -u julakantitharun --password-stdin
+   	        echo %DOCKER_PASS% | docker login -u julakantitharun --password-Tinku@0205
                          docker tag mvnproj:1.0 julakantitharun/mymvnproj:latest
                          docker push julakantitharun/mymvnproj:latest
                          '''
