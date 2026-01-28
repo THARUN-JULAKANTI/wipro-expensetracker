@@ -12,7 +12,7 @@ pipeline {
               git branch: 'training', credentialsId: 'mygithubcred', url: 'https://gitlab.rpsconsulting.in/Jan1user201/tharun-25sub4530.git'
             }
         }
-       stage('Test the Project') {
+         stage('Test the Project') {
             steps {
                echo "Test my JAVA project"
                bat 'mvn clean test' 
@@ -30,14 +30,32 @@ pipeline {
                bat 'mvn clean package -DskipTests' 
             }
         }
-        stage('Test The Appln') {
+        stage(' Build the Docker Image') {
             steps {
-               echo "Testing my JAVA project"
+               echo "Build the Docker Image for mvn project"
+               bat 'docker build -t mvnproj:1.0 .'
             }
         }
-        stage('Deploy the project') {
+         stage('Push Docker Image to DockerHub') {
             steps {
-                echo "Project is getting Deployed"
+               echo "Push Docker Image to DockerHub for mvn project"
+                 withCredentials([string(credentialsId: 'dockerhub-token', variable: 'DOCKER_TOKEN')]) {
+                         bat '''
+   	        echo %DOCKER_TOKEN% | docker login -u julakantitharun --password-stdin 
+                         docker tag mvnproj:1.0 julakantitharun/mymvnproj:latest
+                         docker push julakantitharun/mymvnproj:latest
+                         '''
+                  }
+            }
+        }
+       
+        stage('Deploy the project using Container') {
+            steps {
+                echo "Running Java Application"
+                bat '''
+	docker rm -f myjavaappcont || exit 0
+	docker run --name myjavaappcont julakantitharun/mymvnproj:latest
+	'''
             }
         }
     }
@@ -52,3 +70,12 @@ pipeline {
         }
     }
 }
+
+
+
+
+
+
+
+
+
