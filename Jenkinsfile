@@ -53,6 +53,7 @@ pipeline {
             steps {
                 echo "Running Java Application in k8s"
                 bat '''
+<<<<<<< HEAD
                     minikube delete
                     minikube start
                     minikube status
@@ -67,6 +68,12 @@ pipeline {
 	
 	            '''
            }
+=======
+	docker rm -f myjavaappcont || exit 0
+	docker run --name myjavaappcont julakantitharun/mymvnproj:latest
+	'''
+            }
+>>>>>>> ca313c1a467e6f62c5ec6fe8055f1c66c26f6dfa
         }
         stage('Parrallel Loading of services and Dashboard'){
 			parallel{
@@ -103,3 +110,12 @@ pipeline {
         }
     }
 }
+
+
+
+
+
+
+
+
+
