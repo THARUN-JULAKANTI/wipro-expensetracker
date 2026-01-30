@@ -49,9 +49,9 @@ pipeline {
             }
         }
        
-        stage('Deploy the project using Container') {
+        stage('Deploy the project using k8s') {
             steps {
-                echo "Running Java Application"
+                echo "Running Java Application in k8s"
                 bat '''
 	docker rm -f myjavaappcont || exit 0
 	docker run --name myjavaappcont julakantitharun/mymvnproj:latest
